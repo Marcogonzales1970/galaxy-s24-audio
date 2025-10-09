@@ -1,0 +1,11 @@
+ffmpeg -i "C:\Users\MARCO\Proyectos\Copilot\Copilot 004 mp4 a mp3\2025-10-03 22-08-05.mp4" -vn -acodec libmp3lame "C:\Users\MARCO\Proyectos\Copilot\Copilot 004 mp4 a mp3\audio_extraido.mp3"
+
+ffmpeg -i "C:\Users\MARCO\Proyectos\Copilot\Copilot 004 mp4 a mp3\2025-10-03 22-08-05.mp4" -vn -acodec libmp3lame "C:\Users\MARCO\Proyectos\Copilot\Copilot 004 mp4 a mp3\audio_extraido.mp3"
+
+"C:\ffmpeg\bin\ffmpeg.exe" -i "c:\Users\MARCO\Proyectos\Copilot\Copilot 004 mp4 a mp3\2025-10-03 22-08-05.mp4" -vn -acodec libmp3lame "c:\Users\MARCO\Proyectos\Copilot\Copilot 004 mp4 a mp3\audio_extraido.mp3"
+
+
+
+cd "C:\Users\MARCO\Proyectos\Copilot\Copilot 004 mp4 a mp3" && "C:\ffmpeg\bin\ffmpeg.exe" -i "audio_extraido.mp3" -y "audio_extraido.wav" 
+
+"C:\ffmpeg\bin\ffmpeg.exe" -i "2025-10-03 22-08-05.mp4" -vn -acodec pcm_s16le -ar 44100 -ac 2 "ARCHIVO 001.wav"

@@ -1,0 +1,37 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python:*)",
+      "Bash(dir:*)",
+      "Bash(taskkill:*)",
+      "Bash(\"C:\\ffmpeg\\bin\\ffmpeg.exe\" -i \"audio_extraido.mp3\" -y \"audio_extraido.wav\")",
+      "Bash(pip install:*)",
+      "Bash(yt-dlp:*)",
+      "Bash(setx:*)",
+      "Bash(ffmpeg:*)",
+      "Bash(chcp:*)",
+      "Bash(java:*)",
+      "Bash(winget install:*)",
+      "Bash(instalar_java8.bat)",
+      "Bash(powershell:*)",
+      "Bash(buildozer:*)",
+      "Bash(cmd:*)",
+      "Bash(set JAVA_HOME=C:Program FilesEclipse Adoptiumjdk-8.0.462.8-hotspot)",
+      "Bash(tar:*)",
+      "Bash(unzip:*)",
+      "Bash(start \"\" \"C:\\Users\\MARCO\\Android\\android-studio-installer.exe\")",
+      "Bash(set ANDROID_HOME=C:UsersMARCOAppDataLocalAndroidSdk)",
+      "Bash(set ANDROID_SDK_ROOT=C:UsersMARCOAppDataLocalAndroidSdk)",
+      "Bash(git init:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(git config:*)",
+      "Bash(git remote add:*)",
+      "Bash(git push:*)",
+      "WebFetch(domain:github.com)",
+      "Bash(git remote remove:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

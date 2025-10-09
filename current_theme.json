@@ -1,0 +1,43 @@
+{
+  "name": "Ocean Blue",
+  "type": "dark",
+  "colors": {
+    "bg_primary": "#0f1419",
+    "bg_secondary": "#1e2328",
+    "bg_tertiary": "#2d3238",
+    "fg_primary": "#e6e6e6",
+    "fg_secondary": "#b3b3b3",
+    "fg_disabled": "#666666",
+    "accent_primary": "#00bcd4",
+    "accent_secondary": "#00acc1",
+    "success": "#4caf50",
+    "warning": "#ff9800",
+    "error": "#f44336",
+    "info": "#2196f3"
+  },
+  "fonts": {
+    "default": [
+      "Arial",
+      10
+    ],
+    "heading": [
+      "Arial",
+      14,
+      "bold"
+    ],
+    "code": [
+      "Monaco",
+      10
+    ],
+    "button": [
+      "Arial",
+      10
+    ]
+  },
+  "effects": {
+    "shadow": true,
+    "gradient": true,
+    "blur": true,
+    "transparency": 0.9
+  }
+}

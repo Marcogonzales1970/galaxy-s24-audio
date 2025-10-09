@@ -1,0 +1,76 @@
+# ECOSISTEMA EDUCATIVO - DEPENDENCIAS
+# =====================================
+# Sistema de Aprendizaje Inteligente v1.0
+# Dependencias optimizadas para rendimiento y compatibilidad
+
+# === NÚCLEO DEL SISTEMA ===
+# Reproducción y procesamiento de audio
+pygame>=2.1.0              # Motor de audio principal
+pydub>=0.25.1              # Manipulación de audio
+librosa>=0.9.0             # Análisis de audio avanzado
+pyaudio>=0.2.11            # Grabación de audio
+scipy>=1.9.0               # Procesamiento de señales
+
+# Interfaz gráfica y visualización
+matplotlib>=3.5.0          # Gráficos y visualizaciones
+seaborn>=0.11.0            # Gráficos estadísticos
+Pillow>=9.0.0              # Procesamiento de imágenes
+
+# Computación y datos
+numpy>=1.21.0              # Computación numérica
+pandas>=1.4.0              # Análisis de datos
+
+# === INTELIGENCIA ARTIFICIAL ===
+# Machine Learning y Deep Learning
+torch>=1.12.0              # Framework de ML principal
+transformers>=4.21.0       # Modelos de Hugging Face
+scikit-learn>=1.1.0        # ML clásico
+
+# APIs de IA
+openai>=0.28.0             # GPT y Whisper
+
+# === PROCESAMIENTO DE TEXTO ===
+textblob>=0.17.1           # Análisis de texto
+textdistance>=4.5.0        # Similitud de texto
+
+# === SERVICIOS DE TRADUCCIÓN ===
+googletrans==4.0.0rc1      # Google Translate
+deepl>=1.12.0              # DeepL API
+
+# === RECONOCIMIENTO DE VOZ ===
+speech-recognition>=3.10.0  # Reconocimiento de voz
+pyttsx3>=2.90              # Síntesis de voz
+
+# === CONECTIVIDAD Y APIs ===
+requests>=2.28.0           # Peticiones HTTP
+urllib3>=1.26.0            # HTTP avanzado
+
+# Google Cloud APIs
+google-auth>=2.15.0
+google-auth-oauthlib>=0.7.1
+google-auth-httplib2>=0.1.0
+google-api-python-client>=2.70.0
+
+# Cloud Storage
+dropbox>=11.36.0           # Dropbox API
+
+# === CONTENIDO MULTIMEDIA ===
+yt-dlp>=2023.7.6           # Descarga de YouTube
+spotipy>=2.22.1            # Spotify API
+ffmpeg-python>=0.2.0       # Conversión de video/audio
+wikipedia>=1.4.0           # Wikipedia API
+youtube-search>=2.1.0      # Búsqueda en YouTube
+
+# === ANÁLISIS Y MONITOREO ===
+psutil>=5.9.0              # Información del sistema
+
+# === UTILIDADES ADICIONALES ===
+python-dateutil>=2.8.0     # Manejo de fechas
+pytz>=2022.1               # Zonas horarias
+
+# === OPCIONAL (INSTALAR SI ES NECESARIO) ===
+# Estas dependencias son opcionales y se instalan automáticamente si están disponibles
+
+# wolframalpha>=5.0.0      # Wolfram Alpha API (opcional)
+# pywin32>=227             # Windows APIs (solo Windows)
+# winshell>=0.6            # Shell de Windows (solo Windows)
