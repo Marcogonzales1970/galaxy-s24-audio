@@ -70,14 +70,31 @@ jobs:
 
     - name: Build Samsung Galaxy APK
       run: |
-        buildozer android debug
+        # Configure buildozer if needed
+        if [ ! -f "buildozer.spec" ]; then
+          buildozer init
+        fi
+
+        # Try buildozer first
+        buildozer android debug || {
+          echo "Buildozer failed, trying p4a directly..."
+
+          # Use p4a directly as fallback
+          p4a create --arch arm64-v8a --name reproductorsamsung --package org.samsungaudio.reproductorsamsung --version 1.0 --bootstrap sdl2 --requirements python3,kivy,plyer --private . --permission INTERNET --permission WRITE_EXTERNAL_STORAGE --permission READ_EXTERNAL_STORAGE --permission RECORD_AUDIO --permission MODIFY_AUDIO_SETTINGS --orientation portrait
+
+          # Build APK
+          p4a apk --arch arm64-v8a --name reproductorsamsung --package org.samsungaudio.reproductorsamsung --version 1.0 --bootstrap sdl2 --requirements python3,kivy,plyer --private . --permission INTERNET --permission WRITE_EXTERNAL_STORAGE --permission READ_EXTERNAL_STORAGE --permission RECORD_AUDIO --permission MODIFY_AUDIO_SETTINGS --orientation portrait
+        }
       working-directory: ./Android_App
 
     - name: Upload APK artifact
       uses: actions/upload-artifact@v4
       with:
         name: samsung-galaxy-apk
-        path: Android_App/bin/*.apk
+        path: |
+          Android_App/bin/*.apk
+          Android_App/.p4a/dists/*/dist/*.apk
+          Android_App/dist/*.apk
 
     - name: Create Release
       if: github.ref == 'refs/heads/main' || github.ref == 'refs/heads/master'
@@ -97,6 +114,9 @@ jobs:
 
           📱 Compatible con Samsung Galaxy S24 Ultra
           📦 APK compilado automáticamente en GitHub Actions
-        files: Android_App/bin/*.apk
+        files: |
+          Android_App/bin/*.apk
+          Android_App/.p4a/dists/*/dist/*.apk
+          Android_App/dist/*.apk
         draft: false
         prerelease: false
