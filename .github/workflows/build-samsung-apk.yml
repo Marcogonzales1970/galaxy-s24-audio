@@ -74,19 +74,19 @@ jobs:
       working-directory: ./Android_App
 
     - name: Upload APK artifact
-      uses: actions/upload-artifact@v3
+      uses: actions/upload-artifact@v4
       with:
         name: samsung-galaxy-apk
         path: Android_App/bin/*.apk
 
     - name: Create Release
       if: github.ref == 'refs/heads/main' || github.ref == 'refs/heads/master'
-      uses: actions/create-release@v1
+      uses: softprops/action-gh-release@v2
       env:
         GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       with:
         tag_name: v${{ github.run_number }}
-        release_name: Samsung Galaxy APK v${{ github.run_number }}
+        name: Samsung Galaxy APK v${{ github.run_number }}
         body: |
           🎵 Reproductor de Audio Samsung Galaxy S24 Ultra
 
@@ -97,16 +97,6 @@ jobs:
 
           📱 Compatible con Samsung Galaxy S24 Ultra
           📦 APK compilado automáticamente en GitHub Actions
+        files: Android_App/bin/*.apk
         draft: false
         prerelease: false
-
-    - name: Upload Release Asset
-      if: github.ref == 'refs/heads/main' || github.ref == 'refs/heads/master'
-      uses: actions/upload-release-asset@v1
-      env:
-        GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-      with:
-        upload_url: ${{ steps.create_release.outputs.upload_url }}
-        asset_path: Android_App/bin/reproductorsamsung-1.0-arm64-v8a-debug.apk
-        asset_name: ReproductorSamsung-v${{ github.run_number }}.apk
-        asset_content_type: application/vnd.android.package-archive
