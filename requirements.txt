@@ -3,6 +3,9 @@
 # Sistema de Aprendizaje Inteligente v1.0
 # Dependencias optimizadas para rendimiento y compatibilidad
 
+# === SONG CREATOR TOOL ===
+anthropic>=0.86.0              # Claude API — generación de letras y prompts Suno
+
 # === NÚCLEO DEL SISTEMA ===
 # Reproducción y procesamiento de audio
 pygame>=2.1.0              # Motor de audio principal
